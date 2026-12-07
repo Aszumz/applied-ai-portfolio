@@ -6,6 +6,14 @@ My work includes defining requirements, directing agent handoffs, and reviewing 
 
 Featured Projects
 
+### Small Business AI Enablement
+
+Five prototypes explore weekly business reporting, invoice reconciliation, inventory analysis, document processing, and customer inquiry triage.
+
+I defined the scope, selected the workflows, and approved the synthetic data approach. Codex implemented and verified the prototypes. The walkthroughs show how staff can trace findings to a source record or policy before acting. The customer inquiry assistant uses rules and templates.
+
+[Explore the five-demo showcase](showcases/small-business-ai-enablement/README.md)
+
 Windows AI Desktop Companion
 
 An animated desktop character with speech input and playback, Ollama integration, and Windows desktop automation.
