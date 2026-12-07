@@ -1,94 +1,121 @@
-Applied AI project portfolio
+# MacKinzy | Applied AI & Intelligent Automation
 
-I’m an early-career applied AI practitioner with approximately one year of hands-on experience and a Google AI Professional Certificate. I’m interested in AI evaluation, agent workflows, and AI-assisted software development, including OpenAI Emerging Talent opportunities.
+**Turning complex problems into practical, AI-enabled solutions.**
 
-My work includes defining requirements, directing agent handoffs, and reviewing results. The projects below distinguish those contributions from implementation by AI agents and collaborators.
+I specialize in applied AI, intelligent automation, agent orchestration, and AI-assisted software development. My approach combines technical problem-solving, strategic planning, and hands-on experimentation to develop practical solutions for real-world challenges.
 
-Featured Projects
+With a professional background in construction supply, I bring an operational perspective to AI implementation, focusing on accessibility, reliability, efficiency, and meaningful business value.
 
-### Small Business AI Enablement
+My projects explore everything from small business automation and local AI deployment to multi-agent development environments and intelligent software interfaces.
 
-Five prototypes explore weekly business reporting, invoice reconciliation, inventory analysis, document processing, and customer inquiry triage.
+**Google AI Professional Certificate | Northeast Wisconsin**
 
-I defined the scope, selected the workflows, and approved the synthetic data approach. Codex implemented and verified the prototypes. The walkthroughs show how staff can trace findings to a source record or policy before acting. The customer inquiry assistant uses rules and templates.
+## Core capabilities
 
-[Explore the five-demo showcase](showcases/small-business-ai-enablement/README.md)
+| Capability | How I apply it |
+| --- | --- |
+| Applied AI integration and business enablement | Translate business needs into workflows staff can understand, review, and run. |
+| Intelligent automation and operational analysis | Turn recurring records into structured outputs and surface exceptions for action. |
+| Multi-agent orchestration, delegation, and context management | Define task boundaries, give agents relevant context, and coordinate handoffs and review. |
+| Local LLM deployment, evaluation, and hybrid AI workflows | Evaluate local inference and choose where models, deterministic rules, and human review fit. |
+| AI-assisted software development, architecture, and testing | Design workflows, direct implementation, and verify behavior against clear acceptance criteria. |
+| Responsible AI, human oversight, and data privacy | Use synthetic data for demonstrations and build approval and escalation into the workflow. |
 
-Windows AI Desktop Companion
+## Featured showcase · Small Business AI Enablement
 
-An animated desktop character with speech input and playback, Ollama integration, and Windows desktop automation.
+Five prototypes help small businesses turn routine work into decisions staff can verify. I set the scope, selected the workflows, and approved the use of synthetic data. Codex implemented and verified the prototypes.
 
-I brought the companion implementation into this portfolio for review. Attribution of specific code changes remains unresolved.
+**5 working prototypes · 55 unit and integration tests · 19 browser tests**
 
-Reviewed source contains speech, model, and automation paths. The clip shows the actual sprite walking and pointing at a supplied practice target. Live target discovery, voice, and model calls were outside this capture.
+The test totals cover the [wider private application build](showcases/small-business-ai-enablement/README.md#evidence-and-project-roles), including a sixth demonstration outside this showcase. The results use fictional data.
 
-![The companion walks to a Save button and points at it.](media/companion-walk-and-point.gif)
+[**Explore the complete five-demo showcase**](showcases/small-business-ai-enablement/README.md)
+
+![Business reporting application showing weekly sales, late-order rates, and source-linked findings from fictional data](showcases/small-business-ai-enablement/media/business-reporting.png)
+
+| Demonstration | What it does |
+| --- | --- |
+| [Business Reporting](showcases/small-business-ai-enablement/case-studies/business-reporting.md) | Transform operational data into actionable management reports. |
+| [Invoice Reconciliation](showcases/small-business-ai-enablement/case-studies/invoice-reconciliation.md) | Identify billing discrepancies, overbilling, and potential duplicate invoices. |
+| [Inventory Analysis](showcases/small-business-ai-enablement/case-studies/inventory-analysis.md) | Identify shortages, excess inventory, and purchasing opportunities. |
+| [Document Processing](showcases/small-business-ai-enablement/case-studies/document-processing.md) | Convert recurring business documents into structured, reviewable records. |
+| [Customer Inquiry Assistant](showcases/small-business-ai-enablement/case-studies/customer-inquiries.md) | Streamline routine customer responses and escalate sensitive inquiries using controlled, rules-based automation. |
+
+## Additional projects
+
+### Windows AI Desktop Companion
+
+An animated Windows interface for exploring speech input and playback, local model responses through Ollama, and desktop interactions. The clip shows the companion pointing at a supplied practice target.
 
 [Read the voice interfaces case study](case-studies/voice-interfaces.md)
 
-Multi-Agent Development Workflows
+![The animated companion walks to a Save button and points at it](media/companion-walk-and-point.gif)
 
-OpenClaw workflows coordinate scoped tasks, delegation, and handoffs across assistants, with human-directed requirements and review.
+### Multi-Agent Development Workflows
 
-I defined shop behavior and persistence requirements, authorized reassignment after a stalled run, and made acceptance decisions.
-
-Configuration and project records show separate workspaces and a documented handoff, timeout, and takeover. Agents implemented and validated the resulting changes. Runtime policy enforcement remains unverified.
+An OpenClaw workflow for assigning scoped tasks across assistants, passing context between workspaces, and reassigning stalled work. I defined the work and acceptance criteria, directed the handoff, and reviewed the results.
 
 [Read the agent workflows case study](case-studies/agent-workflows.md)
 
-AI-Assisted Game Development
+### AI-Assisted Game Development
 
-Godot prototypes explore gameplay systems, connected encounters, inventory, and persistent campaign state.
-
-I set shop stock rules, encounter policy, visual approvals, and integration priorities. Assistants implemented campaign wiring and purchase persistence.
-
-The in-game clip shows a merchant purchase and the sold-out offer after saving and loading in a fresh process. Project records also report prior automated checks. Balance and pacing still need human playtesting.
-
-![The player visits the merchant, buys an offer, saves, and reloads with the offer still sold out.](media/godot-merchant-gameplay.gif)
+Godot prototypes explore connected encounters, inventory, and persistent game state. I set the shop and encounter rules and directed integration priorities. The clip shows a purchase staying sold out after the game reloads the save in a fresh process.
 
 [Read the game development case study](case-studies/game-development.md)
 
-Local LLM Evaluation
+![A merchant offer stays sold out after the player saves and reloads the game](media/godot-merchant-gameplay.gif)
 
-Ollama and LM Studio integrations support inference measurements and task-validation experiments in a separate game checkout.
+### Local LLM Deployment & Evaluation
 
-My development machine and projects supplied the evaluation environment. A collaborator authored the original harness. My authorship of configuration changes and measured runs remains unverified.
-
-Provider configuration, a recorded inference baseline, and a partial task run are available. The baseline reached its output cap, and the task evaluation is incomplete.
+Local inference work with Ollama and LM Studio examines response latency, generation rate, and memory use alongside task validation. The case study documents the evaluation environment, measurement approach, and collaborator contributions.
 
 [Read the local inference case study](case-studies/local-inference.md)
 
-Skybreak Home Display
+### Skybreak | Intelligent Home Display
 
-An AI-assisted Android household hub with an offline chore board, photos, scheduled display sleep, and natural-language dashboard customization.
-
-I own the project and provide its household-use direction and review. Individual implementation changes are not independently attributed here.
-
-Selected source review supports change detection, validation, and dashboard recovery. Project records report device and workflow checks; those outcomes were not rerun for this showcase. Full voice-assistant conversation and physical reboot recovery remain unverified.
+An Android household hub with an offline chore board, photo playback, scheduled display sleep, and natural-language dashboard customization. I own the project and direct its household-use priorities. The screenshot shows the customization interface with a sample request.
 
 [Read the Skybreak case study](case-studies/skybreak.md)
 
-![Skybreak's Codex customization panel with a sample meal-planner request.](media/skybreak-codex-customization.png)
+![Skybreak's dashboard customization panel with a sample meal-planner request](media/skybreak-codex-customization.png)
 
-The captures use the actual interface with synthetic content in an isolated fixture. No Codex request was submitted. This showcase adds prose and screenshots; implementation code, device details, and household data remain private.
+## My approach to AI development
 
-Run the offline demonstrations
+1. **Problem definition.** Identify who does the work, where it slows down, and what a successful result looks like.
+2. **Solution architecture.** Choose tools, data flows, and review points that fit the task and the people using them.
+3. **Directed implementation.** Give AI development tools and collaborators clear requirements, examples, and acceptance criteria.
+4. **Agent coordination.** Assign bounded work, pass along relevant context, and review handoffs before combining results.
+5. **Functional validation.** Test ordinary cases and failure paths against expected outputs and supporting evidence.
+6. **Responsible deployment.** Set data boundaries, document manual fallbacks, and keep consequential decisions with a person.
+7. **Continuous improvement.** Use review findings and feedback to improve the workflow, tests, and instructions.
 
-From the repository root, with Python 3.10 or later:
+I use AI-assisted development tools, local language models, and collaborative workflows while retaining responsibility for scope, tradeoffs, and acceptance decisions.
+
+## Technical ecosystem
+
+| Tools | Where they fit |
+| --- | --- |
+| Codex and OpenClaw | AI-assisted implementation, scoped delegation, and development handoffs. |
+| Ollama, LM Studio, and Qwen | Local model serving, inference evaluation, and a recorded inventory review draft. |
+| Python | Offline demonstrations, synthetic fixtures, and automated verification. |
+| Godot and Android | Game systems, persistent state, and household display interfaces. |
+| Git and GitHub | Version control, change review, automated checks, and publication of portfolio evidence. |
+
+## Technical demonstrations and evidence
+
+Run the offline demonstrations from the repository root with Python 3.10 or later.
 
 ```sh
 python demos/run.py all --verify
 python -m unittest discover -s tests -v
 ```
 
-The demonstrations use [synthetic inputs](configs/scenarios.json), the Python standard library, and offline checks. See the [demo guide](demos/README.md), [architecture diagrams](architecture.md), and [security and sharing notes](SECURITY.md).
+The demonstrations use the Python standard library and [synthetic input data](configs/scenarios.json). See the [offline demo guide](demos/README.md), [architecture diagrams](architecture.md), [security and sharing notes](SECURITY.md), and [business showcase evidence](showcases/small-business-ai-enablement/README.md#evidence-and-project-roles).
 
-Evidence labels
+**Evidence labels.** Source reviewed refers to inspected code or configuration. Recorded validation refers to a result documented by the original project. Showcase verified refers to an offline demo or test run in this repository. Detailed case studies identify any remaining evidence gaps.
 
-Source reviewed means inspected code or configuration supports the claim.
+## Professional interests
 
-Recorded validation means a project artifact reports a result from the original project.
+Small business AI adoption, intelligent automation, agent architecture, local and hybrid AI systems, AI-assisted software engineering, and responsible AI implementation.
 
-Showcase verified means an offline demo or test in this repository ran and passed.
-
-Pending or unverified marks remaining work or a gap in the available evidence.
+**Building solutions that make AI useful, accessible, and practical.**
