@@ -1,0 +1,6 @@
+asOf,historyFrom,historyThrough,lookbackDays,reviewDays,slowDays,excessDays,data_policy,sku,item,stock_file,stock_record,sales_file,sales_records,units_sold,on_hand,inbound_due,committed,lead_days,safety_stock,pack_size,available_now,inventory_position,reorder_point,target,shortage,slow,excess_units,suggested_order,reviewed
+2026-12-01,2026-11-02,2026-12-01,30,7,21,45,Synthetic inputs only,BIT,Driver bit set,synthetic-stock.csv,5,synthetic-sales.csv,8 9,10,18,8,20,6,0,6,-2,6,2,5,true,false,0,0,false
+2026-12-01,2026-11-02,2026-12-01,30,7,21,45,Synthetic inputs only,SCREW,Deck screw box,synthetic-stock.csv,2,synthetic-sales.csv,2 3 4,90,12,0,2,7,5,12,10,10,26,47,true,false,0,48,true
+2026-12-01,2026-11-02,2026-12-01,30,7,21,45,Synthetic inputs only,GLUE,Wood glue bottle,synthetic-stock.csv,3,synthetic-sales.csv,5,3,30,0,0,5,2,6,30,30,3,4,false,true,23,0,false
+2026-12-01,2026-11-02,2026-12-01,30,7,21,45,Synthetic inputs only,MASK,Dust mask box,synthetic-stock.csv,6,synthetic-sales.csv,,0,8,0,0,3,2,4,8,8,2,2,false,true,6,0,false
+2026-12-01,2026-11-02,2026-12-01,30,7,21,45,Synthetic inputs only,TAPE,Painter tape roll,synthetic-stock.csv,4,synthetic-sales.csv,6 7,15,75,0,0,7,4,12,75,75,8,11,false,false,48,0,false
